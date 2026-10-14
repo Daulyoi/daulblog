@@ -1,0 +1,40 @@
+layout = "card"
+
+[[item]]
+title = "IPB Space"
+link = "https://github.com/HusniAbdillah/ipb-space"
+content = "A facility booking platform built as a System Design course final project. Architected the backend with FastAPI, Docker, JWT auth, and deployed on Railway."
+image = "/img/ipb-space.webp"
+badge = "2025"
+tags = ["FastAPI", "Docker", "JWT", "Appwrite", "Railway", "Python"]
+
+[[item]]
+title = "CodePanda - Andamata"
+link = "https://github.com/Daulyoi"
+content = "A high-performance web profile for a travel agency, built solo with Astro.js and SCSS. Features SEO optimization, static paths, and CMS-driven rich text."
+badge = "2025"
+tags = ["Astro.js", "SCSS", "SEO", "CMS", "Freelance"]
+
+[[item]]
+title = "AkuCuciin"
+link = "https://github.com/Daulyoi"
+content = "A responsive order-placement flow for a high-traffic laundry delivery platform with real-time location mapping."
+image = "/img/akucuciin.webp"
+badge = "2025"
+tags = ["React", "Leaflet.js", "Bento Grid", "Postman"]
+
+[[item]]
+title = "ITTODAY 2025"
+link = "https://ittoday.web.id/"
+content = "A website for ITTODAY 2025, a national level competition event held by HIMALKOM. Built with React. Worked in a team as a frontend developer."
+image = "/img/ittoday-2025.webp"
+badge = "2025"
+tags = ["React", "Tailwind CSS", "Express.js", "Team Project"]
+
+[[item]]
+title = "Orlin Farm"
+link = "https://github.com/Daulyoi/orlin-farm-rpl"
+content = "A website for a local business, built as a final project for my software engineering course. Built with Laravel. Worked in a team as a backend developer."
+image = "/img/orlinfarm.webp"
+badge = "2024"
+tags = ["Laravel", "PHP", "Team Project"]

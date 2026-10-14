@@ -13,4 +13,4 @@ recent_max = 15
 recent_more_text = "more »"
 +++
 
-Hi, thank you for visiting. Have a look around.
+Most of what's here is stuff I built ([projects](/projects)) and stuff I had thought about ([posts](/posts)). The thoughts are usually more coherent than the code. If you want the respectable version of me, refer to [about](/about).

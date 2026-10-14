@@ -1,6 +1,6 @@
 base_url = "https://blogyk.pages.dev/"
-title = "This and That"
-description = "Im working on this bit"
+title = "Daffa Aulia — Daul"
+description = "Daul's corner of the internet — projects, rants, and half-baked opinions."
 default_language = "en"
 theme = "serene"
 output_dir = "public"
@@ -35,20 +35,18 @@ anchors = "on"
 
 nav = [
   { name = "posts", path = "/posts" },
-  { name = "collections", path = "/collections" },
+  { name = "projects", path = "/projects" },
   { name = "about", path = "/about" },
 ]
 
 # Your info on the home page, if you don't want to display handle/bio/avatar, simply comment out that line
 name = "Daffa Aulia"
 handle = "Daul"
-bio = "CompSci Major. I love looking at open source projects. I do SWE, Cloud infra soon maybe? Who knows. Welcome to my headspace."
-# avatar = "img/avatar.webp"
+bio = "CS student who reads news about software and posts about it as if I get paid doing it."
+avatar = "img/avatar.webp"
 links = [
-  { name = "GitHub", icon = "github", url = "https://github.com/<your-username>" },
-  { name = "Email", icon = "email", url = "mailto:<your-email-address>" },
-  { name = "LinkedIn", icon = "linkedin", url = "https://linkedin.com/in/<your-username>" },
-  # { name = "Mastodon", icon = "mastodon", url = "https://mastodon.social/<your-username>", rel_me = true },
+  { name = "GitHub", icon = "github", url = "https://github.com/Daulyoi" },
+  { name = "LinkedIn", icon = "linkedin", url = "https://www.linkedin.com/in/daffaauliams/" },
 ]
 blog_section_path = "/posts" # Path of the main blog section, used by home page's recent posts and tags pages
 
