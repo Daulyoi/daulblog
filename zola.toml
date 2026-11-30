@@ -41,7 +41,7 @@ nav = [
 
 # Your info on the home page, if you don't want to display handle/bio/avatar, simply comment out that line
 name = "Daffa Aulia"
-handle = "Daul"
+# handle = "Daul"
 bio = "Computer Science student at IPB University focused on DevOps, cloud infrastructure, CI/CD, and automation."
 avatar = "img/avatar.webp"
 links = [
