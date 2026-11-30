@@ -1,6 +1,6 @@
 base_url = "https://blogyk.pages.dev/"
-title = "Daffa Aulia — Daul"
-description = "Daul's corner of the internet — projects, rants, and half-baked opinions."
+title = "Daffa Aulia"
+description = "Portfolio and technical blog of Daffa Aulia — DevOps engineer and Computer Science student focused on cloud infrastructure, CI/CD, and automation."
 default_language = "en"
 theme = "serene"
 output_dir = "public"
@@ -42,7 +42,7 @@ nav = [
 # Your info on the home page, if you don't want to display handle/bio/avatar, simply comment out that line
 name = "Daffa Aulia"
 handle = "Daul"
-bio = "CS student who reads news about software and posts about it as if I get paid doing it."
+bio = "Computer Science student at IPB University focused on DevOps, cloud infrastructure, CI/CD, and automation."
 avatar = "img/avatar.webp"
 links = [
   { name = "GitHub", icon = "github", url = "https://github.com/Daulyoi" },
@@ -55,7 +55,7 @@ color_scheme = "auto" # "auto" | "light" | "dark"
 
 # og_image = "img/og.png" # The default image for social media sharing (Open Graph), a path in static folder or a full URL
 
-footer_copyright = "© 2026 Daulyoi"
+footer_copyright = "© 2026 Daffa Aulia"
 footer_credits = true # Whether to show "Built with zola and serene" in footer
 
 not_found_error_text = "404 Not Found"
